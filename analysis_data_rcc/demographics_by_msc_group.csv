@@ -1,0 +1,5 @@
+MSC_GROUP,N_patients,N_events,Median_OS_months,Percent_male
+0 sites,69,4,13.4,68.1
+1-2 sites,100,11,23.2,78.0
+3-4 sites,77,23,34.9,80.5
+>=5 sites,175,101,25.3,73.1
